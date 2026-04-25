@@ -1,59 +1,89 @@
-# GaleriaFotosInteractiva
+# Galería de Fotos Interactiva
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.6.
+## Descripción
 
-## Development server
+Este proyecto consiste en el desarrollo de una **galería de fotos
+interactiva** utilizando Angular.\
+La aplicación permite visualizar imágenes en formato grid, agregar
+nuevas fotos mediante un formulario, dar "me gusta" a las imágenes y
+eliminarlas cuando sea necesario.
 
-To start a local development server, run:
+La información se mantiene durante la sesión del navegador utilizando
+`sessionStorage`, por lo que no se requiere una base de datos.
 
-```bash
+Este proyecto simula una funcionalidad solicitada por un cliente dentro
+de una agencia digital, enfocada en mejorar la interacción del usuario
+con el contenido visual.
+
+------------------------------------------------------------------------
+
+## Tecnologías utilizadas
+
+-   Angular 21
+-   TypeScript
+-   HTML
+-   CSS
+-   Angular Forms
+-   SessionStorage
+
+------------------------------------------------------------------------
+
+## Funcionalidades
+
+La aplicación incluye las siguientes características:
+
+-   Visualización de fotos en formato **grid**
+-   Agregar nuevas fotos mediante un **formulario**
+-   Sistema de **Me gusta (likes)** por foto
+-   Eliminación de fotos
+-   Contador total de likes en toda la galería
+-   Persistencia de datos durante la sesión del navegador
+
+------------------------------------------------------------------------
+
+## Estructura del proyecto
+```
+src/
+ ├── app/
+ │    ├── app.ts
+ │    ├── app.html
+ │    ├── app.css
+ │
+ ├── main.ts
+ └── index.html
+```
+------------------------------------------------------------------------
+
+## Instalación y ejecución
+
+1.  Instalar dependencias
+```
+npm install
+```
+
+2.  Ejecutar el servidor de desarrollo
+```
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+3.  Abrir el navegador en:
 ```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
+http://localhost:4200
 ```
+------------------------------------------------------------------------
 
-## Building
+# Evidencia
+## Grid
+![grid](public/assets/grid.png)
 
-To build the project run:
+## Agregar
+![agregar](public/assets/agregar.png)
 
-```bash
-ng build
-```
+## Agregado
+![agregado](public/assets/agregado.png)
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Eliminar (Everest)
+![eliminar](public/assets/eliminar.png)
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Likes
+![likes](public/assets/likes.png)
